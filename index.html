@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="movil.css">
+  <link rel="stylesheet" href="fancybox.css/fancybox.css">
+  <!-- Siempre de primero -->
+  <script src='https://code.jquery.com/jquery-3.7.1.min.js'></script>
+  <!-- fontawson -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css' />
+  <script src='https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js'></script>
+  <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css'>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js'></script>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js'></script>
+  
+  
+  <title>VOSK - Barberia</title>
+</head>
+
+<body>
+
+  <!-- MARK: boton subir -->
+  <div class="btnsubir">
+    <a href="#"><i class="fa-regular fa-circle-up"></i></a>
+  </div>
+
+  <!-- MARK: HEADER -->
+   <header>
+    <img src="imagenes/logo.png">
+
+    <a href="#" id="iconomenu" class="menu"><i class="fa-solid fa-bars"></i></a>
+
+    <nav id="menu">
+      <ul>
+        <a href="#"><li>HOME</li></a>
+        <a href="#"><li>ABOUT US</li></a>
+        <a href="#"><li>SERVICES</li></a>
+        <a href="#"><li>PRICING</li></a>
+        <a href="#"><li>TEAM</li></a>
+        <a href="#"><li>GALLERY</li></a>
+        <a href="#"><li>CONTACTS</li></a>
+      </ul>
+    </nav>
+
+    <div class="conticonos">
+      <a href="#" class="iconos"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" class="iconos"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" class="iconos"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+   </header>
+
+<!-- MARK: contenedor de imagen y texto h1 -->
+   <section class="contbarber">
+    <div class="contslide">
+      <div class="callbacks_container">
+        <ul class="rslides" id="slider4">
+          <li>
+            <img src="imagenes/bg-header.png">
+            <p class="caption">Conoce mas de nuestros servicios</p>
+          </li>
+          <li>
+            <img src="imagenes/bg-services.png" alt="">
+            <p class="caption">Personal capacitado</p>
+          </li>
+          <li>
+            <img src="imagenes/booking.png" alt="">
+            <p class="caption">Separa tu cupo ya</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <article class="animate__backInRight animate__animated wow">
+      <h1>BARBERS & <br> HAIR CUTTING</h1>
+
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquam, rerum possimus culpa numquam inventore voluptates recusandae cumque.</p>
+
+      <a href="#">MAKE APPOINTMENT</a>
+    </article>
+   </section>
+
+   <!-- MARK: seccion 2 con imagen y posible modal y video -->
+   <section class="contmodales">
+    <article class="animate__animated animate__bounceInLeft wow">
+      <div class="titulos">
+        <h2>ABOUT US</h2>
+
+        <hr>
+      </div>
+
+      <h2>The Barder Shop Science 1998</h2>
+
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nesciunt, expedita totam! Quo excepturi, illo harum expedita dignissimos modi ex tempora pariatur perspiciatis eos repudiandae asperiores, maxime odio voluptas placeat suscipit? <br> <br>
+
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi rem magnam voluptatum dolorem et aspernatur voluptatibus, non laudantium? Saepe, quod? <br><br>
+
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nesciunt, expedita totam! Quo excepturi, illo harum expedita dignissimos modi ex tempora pariatur perspiciatis eos repudiandae asperiores, maxime odio voluptas placeat suscipit?
+      </p>
+
+      <div class="firma">
+        <figure class="imgfirma">
+          <img src="imagenes/signature.png">
+        </figure>
+
+        <h3>Jeremy White <br> <span class="dorado">CEO OF THE COMPANY</span></h3>
+      </div>
+    </article>
+
+    <figure class="modalidades animate__backInRight animate__animated wow">
+      <img src="imagenes/aboutus.png">
+
+      <div class="btnmodal">
+        <a href="#" id="btn"><i class="fa-regular fa-circle-play"></i></a>
+      </div>
+    </figure>
+   </section>
+
+   <!-- MARK: modal -->
+     <div class="modal" id="modal">
+      <a href="#" id="cerrar"><i class="fa-solid fa-x"></i></a>
+
+      <div class="youtube">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/_GSc3uAm8rQ?si=UAPeNV92WQs3g1Nt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  
+   <!-- MARK: seccion 3 GRid -->
+    <section class="contgrid">
+      <div class="titulos">
+        <h2>WHAT WE OFFER</h2>
+
+        <hr>
+      </div>
+
+      <h2>Explore services</h2>
+
+      <div class="grid">
+        <article class="animate__backInUp animate__animated wow">
+          <figure>
+            <img src="imagenes/icono1.png">
+          </figure>
+          <h3>Hair Cutting Style</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit itaque nobis</p>
+        </article>
+
+        <article class="animate__backInUp animate__animated wow">
+          <figure>
+            <img src="imagenes/icono2.png">
+          </figure>
+          <h3>Hair Washing</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit itaque nobis</p>
+        </article>
+
+        <article class="animate__backInUp animate__animated wow">
+          <figure>
+            <img src="imagenes/icono3.png">
+          </figure>
+          <h3>Body Treatments</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit itaque nobis</p>
+        </article>
+
+        <article class="animate__backInUp animate__animated wow">
+          <figure>
+            <img src="imagenes/icono4.png">
+          </figure>
+          <h3>Beauty &amp; Spa</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit itaque nobis</p>
+        </article>
+
+        <article class="animate__backInUp animate__animated wow">
+          <figure>
+            <img src="imagenes/icono5.png">
+          </figure>
+          <h3>Stylist Shaving</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit itaque nobis</p>
+        </article>
+
+        <article class="animate__backInUp animate__animated wow">
+          <figure>
+            <img src="imagenes/icono6.png">
+          </figure>
+          <h3>Multi Hair Colors</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit itaque nobis</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MARK: parallax y acordeon -->
+    <section class="contpara">
+      <div class="filtro"></div>
+
+      <div class="contenido">
+        <div class="subt">
+          <h2>OUR BARBER PRICING</h2>
+
+          <hr>
+        </div>
+
+        <h2 class="conti">Pricing</h2>
+
+        <div class="contenidogrid">
+
+          <div class="contcolum">
+
+            <!-- primer acordeon1 -->
+            <section class="contitem">
+
+              <div class="contdiv">
+
+                <div class="divisor">
+                  <h3>Hair Cutting & Fitting</h3>
+                  <span>$60</span>
+                </div>
+
+                <i class="fa-solid fa-angle-down"></i>
+              </div>
+
+              <article>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, aliquam!</p>
+              </article>
+
+            </section>
+
+            <!-- acordeon 2 -->
+            <section class="contitem">
+
+              <div class="contdiv">
+
+                <div class="divisor">
+                  <h3>Shaving & Facial</h3>
+                  <span>$60</span>
+                </div>
+
+                <i class="fa-solid fa-angle-down"></i>
+              </div>
+
+              <article>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, aliquam!</p>
+              </article>
+
+            </section>
+
+            <!-- acordeon 3 -->
+            <section class="contitem">
+
+              <div class="contdiv">
+
+                <div class="divisor">
+                  <h3>Shaving & Facial</h3>
+                  <span>$60</span>
+                </div>
+
+                <i class="fa-solid fa-angle-down"></i>
+              </div>
+
+              <article>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, aliquam!</p>
+              </article>
+
+            </section>
+
+            <!-- acordeon 4 -->
+            <section class="contitem">
+
+              <div class="contdiv">
+
+                <div class="divisor">
+                  <h3>Facial & Face Wash</h3>
+                  <span>$60</span>
+                </div>
+
+                <i class="fa-solid fa-angle-down"></i>
+              </div>
+
+              <article>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, aliquam!</p>
+              </article>
+
+            </section>
+          </div>
+
+          <!-- division de columna -->
+          <div class="contcolum">
+
+            <!-- primer acordeon1 -->
+            <section class="contitem">
+
+              <div class="contdiv">
+
+                <div class="divisor">
+                  <h3>Hair Cutting & Fitting</h3>
+                  <span>$60</span>
+                </div>
+
+                <i class="fa-solid fa-angle-down"></i>
+              </div>
+
+              <article>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, aliquam!</p>
+              </article>
+
+            </section>
+
+            <!-- acordeon 2 -->
+            <section class="contitem">
+
+              <div class="contdiv">
+
+                <div class="divisor">
+                  <h3>Shaving & Facial</h3>
+                  <span>$60</span>
+                </div>
+
+                <i class="fa-solid fa-angle-down"></i>
+              </div>
+
+              <article>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, aliquam!</p>
+              </article>
+
+            </section>
+
+            <!-- acordeon 3 -->
+            <section class="contitem">
+
+              <div class="contdiv">
+
+                <div class="divisor">
+                  <h3>Shaving & Facial</h3>
+                  <span>$60</span>
+                </div>
+
+                <i class="fa-solid fa-angle-down"></i>
+              </div>
+
+              <article>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, aliquam!</p>
+              </article>
+
+            </section>
+
+            <!-- acordeon 4 -->
+            <section class="contitem">
+
+              <div class="contdiv">
+
+                <div class="divisor">
+                  <h3>Facial & Face Wash</h3>
+                  <span>$60</span>
+                </div>
+
+                <i class="fa-solid fa-angle-down"></i>
+              </div>
+
+              <article>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, aliquam!</p>
+              </article>
+
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARK: Carousel -->
+     
+     <section class="sliders">
+        <div class="contitulos">
+          <div class="titulos">
+          <h2>MEET OUR SPECIALIST</h2>
+
+          <hr>
+        </div>
+
+      <h2>TEAM</h2>
+        </div>
+      <div id="slide-container">
+        <!-- imagen 1 -->
+        <article class="slide ">
+          <figure>
+            <img src="imagenes/barber-1.jpg">
+          </figure>
+
+          <h2>David Cooper</h2>
+
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur doloribus rem inventore quas nemo.</p>
+
+          <a href="">READ MORE</a>
+        </article>
+
+        <!-- imagen 2 -->
+        <article class="slide">
+          <figure>
+            <img src="imagenes/barber-2.jpg">
+          </figure>
+
+          <h2>John Smith</h2>
+
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur doloribus rem inventore quas nemo.</p>
+
+          <a href="">READ MORE</a>
+        </article>
+
+        <!-- imagen 3 -->
+        <article class="slide">
+          <figure>
+            <img src="imagenes/barber-3.jpg">
+          </figure>
+
+          <h2>Jerey White</h2>
+
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur doloribus rem inventore quas nemo.</p>
+
+          <a href="">READ MORE</a>
+        </article>
+
+        <!-- imagen 4 -->
+        <article class="slide">
+          <figure>
+            <img src="imagenes/barber-4.png">
+          </figure>
+
+          <h2>Sofia Mayer</h2>
+
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur doloribus rem inventore quas nemo.</p>
+
+          <a href="">READ MORE</a>
+        </article>
+      </div>
+
+      <div class="slide-controls">
+        <div class="slide-indicators">
+          <a href="#" class="slide-indicator active"></a>
+          <a href="#" class="slide-indicator"></a>
+          <a href="#" class="slide-indicator"></a>
+          <a href="#" class="slide-indicator"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARK: Formulario -->
+    <section class="contres">
+       <figure>
+         <img src="imagenes/booking.png">
+      </figure>
+
+      <article>
+        <div class="contitures">
+          <div class="titulores"> 
+            <h2>Booking</h2>
+
+            <hr>
+          </div>
+        </div>
+
+        <h2 class="h22">MAKE APPOINTMENT</h2>
+
+        <form action="">
+          <input type="text" placeholder="Name*" required>
+          <input type="text" placeholder="Last Name*" required>
+          <input type="cel" placeholder="Phone*" required>
+          <input type="email" placeholder="Email*" required>
+          <input type="date" placeholder="mm/dd/yyyy" required>
+          <input type="time" placeholder="--:-- -----" required>
+
+          <button>MAKE APPOINTMENT</button>
+        </form>
+      </article>
+    </section>
+
+    <!-- MARK: fancy -->
+     <div class="margen">
+      <div class="contenido">
+        <div class="subt">
+          <h2>PHOTOS OF OUR WORK</h2>
+
+          <hr>
+        </div>
+
+        <h2 class="conti">GALLERY</h2>
+     </div>
+    </div>
+
+    <section class="galeria">
+      
+            <a data-fancybox="gallery" data-src="imagenes/gallery-1.png" data-caption="FOTO 1 Galeria">
+              <figure class="contenedor_imagen">
+              <img src="imagenes/gallery-1.png" alt="" class="imagen">
+            </figure>
+            </a>
+
+            <a data-fancybox="gallery" data-src="imagenes/gallery-2.png" data-caption="FOTO 2 Galeria">
+              <figure class="contenedor_imagen">
+              <img src="imagenes/gallery-2.png" alt="" class="imagen">
+            </figure>
+            </a>
+
+            <a data-fancybox="gallery" data-src="imagenes/gallery-3.png" data-caption="FOTO 3 Galeria">
+              <figure class="contenedor_imagen">
+              <img src="imagenes/gallery-3.png" alt="" class="imagen">
+            </figure>
+            </a>
+
+            <a data-fancybox="gallery" data-src="imagenes/gallery-4.png.png" data-caption="FOTO 4 Galeria">
+              <figure class="contenedor_imagen">
+              <img src="imagenes/gallery-4.png" alt="" class="imagen">
+            </figure>
+            </a>
+            
+            <a data-fancybox="gallery" data-src="imagenes/gallery-5.png" data-caption="FOTO 5 Galeria">
+              <figure class="contenedor_imagen">
+              <img src="imagenes/gallery-5.png" alt="" class="imagen">
+            </figure>
+            </a>
+
+            <a data-fancybox="gallery" data-src="imagenes/gallery-6.png" data-caption="FOTO 6 Galeria">
+            <figure class="contenedor_imagen">
+                  <img src="imagenes/gallery-6.png" alt="" class="imagen">
+            </figure>
+            </a>
+          </section>
+
+    </div>
+
+    <!-- MARK: Footer -->
+    <footer>
+        <div class="contcontra">
+          <h2>ADDRESS</h2>
+
+          <hr>
+        </div>
+
+        <h2 class="hcont">Contacts</h2>
+
+        <div class="fle">
+          <div class="divisores">
+           <h3>Our location</h3>
+
+           <p>2900 Lapeer Rd, Port Hurons, MI 49070</p>
+          </div>
+
+          <div class="divisores">
+            <h3>PHONE</h3>
+
+            <p>+1 (800) 478-42-51</p>
+            <p>+1 (800) 474-23-82</p>
+          </div>
+
+          <div class="divisores">
+            <h3>EMAIL</h3>
+
+            <p>info@companyname.com</p>
+            <p>vosk@companyname.com</p>
+          </div>
+        </div>
+    </footer>
+
+    <!-- MARK: Scripts -->
+   <script src="funciones.js"></script>
+   <script src="carrousel.js/carrousel.js"></script>
+   <script src="fancybox_min.js/fancybox_min.js"></script>
+   <script src="responsiveslides.js/responsiveslides.js"></script>
+</body>
+</html>
